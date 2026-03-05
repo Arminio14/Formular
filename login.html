@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            background-image: url("Background2.jpg");
+            background-size: cover;
+            background-position: center; 
+            background-repeat: no-repeat; 
+            background-attachment: fixed;
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+        .container { 
+            background: white; 
+            padding: 35px; 
+            border-radius: 12px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+            width: 100%; 
+            max-width: 320px; 
+        }
+        h2 { 
+            text-align: center; 
+            color: #444; 
+        }
+        label { 
+            display: block; 
+            margin-top: 15px; 
+            font-weight: bold; 
+        }
+        input { 
+            width: 100%; 
+            padding: 10px; 
+            margin-top: 5px; 
+            border: 1px solid #ddd; 
+            border-radius: 6px; 
+            box-sizing: border-box; 
+        }
+        .button-login { 
+            width: 100%; 
+            padding: 12px; 
+            background: #4a90e2; 
+            color: white; 
+            border: none; 
+            border-radius: 6px; 
+            margin-top: 25px; 
+            cursor: pointer; 
+            font-weight: bold; 
+        }
+        .fehlermeldung { 
+            color: #e74c3c; 
+            font-size: 0.8em; 
+            margin-top: 10px; 
+            display: none; 
+            text-align: center; 
+        }
+        .link-zurück { 
+            display: block; 
+            text-align: center; 
+            margin-top: 15px; 
+            color: #666; 
+            text-decoration: none; 
+            font-size: 0.8em; 
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Login</h2>
+        <form id="loginFormular">
+            <label>E-Mail</label>
+            <input type="email" id="loginEmail" required>
+            
+            <label>Passwort</label>
+            <input type="password" id="loginPasswort" required>
+            
+            <div id="fehlerAnzeige" class="fehlermeldung">E-Mail oder Passwort falsch!</div>
+            
+            <button type="submit" class="button-login">Einloggen</button>
+        </form>
+        <a href="index.html" class="link-zurück">Abbrechen</a>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

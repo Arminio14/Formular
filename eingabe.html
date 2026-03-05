@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Eingabe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("Background2.jpg");
+            background-size: cover;
+            background-position: center; 
+            background-repeat: no-repeat; 
+            background-attachment: fixed;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .haupt-container {
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .button-speichern {
+            width: 100%;
+            padding: 15px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .link-übersicht {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #007bff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="haupt-container">
+        <h2>Event-Anmeldung</h2>
+        
+        <form id="meinFormular">
+            <label>Name</label>
+            <input type="text" id="feldName" required>
+
+            <label>E-Mail</label>
+            <input type="email" id="feldEmail" required>
+
+            <label>Gästeanzahl</label>
+            <input type="number" id="feldGäste" min="1" required>
+
+            <label>Datum</label>
+            <input type="date" id="feldDatum" required>
+
+            <label>Kategorie</label>
+            <select id="feldKategorie" required>
+                <option value="">Bitte wählen...</option>
+                <option value="Standard">Standard</option>
+                <option value="VIP">VIP</option>
+            </select>
+
+            <label>Wünsche</label>
+            <textarea id="feldNachricht" rows="3" required></textarea>
+
+            <button type="submit" class="button-speichern">Eintrag speichern</button>
+        </form>
+
+        <a href="übersicht.html" class="link-übersicht">Zur Übersicht gehen →</a>
+    </div>
+
+    <script src="eingabe.js"></script>
+</body>
+</html>
